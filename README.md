@@ -2,7 +2,7 @@
 
 Análise de prazos, atrasos e satisfação nas entregas de um e-commerce brasileiro, feita com **SQL (BigQuery)** e um dashboard no **Looker Studio**.
 
-🔗 **Dashboard:** [(https://datastudio.google.com/reporting/3f468b60-ea3c-4071-90d4-f9581363ce23/page/7MDFG)]
+🔗 **Dashboard:** [Abrir no Looker Studio](https://datastudio.google.com/reporting/3f468b60-ea3c-4071-90d4-f9581363ce23/page/7MDFG)
 
 ![Visão geral do dashboard](imagem/dashboard_visao_geral.PNG)
 
