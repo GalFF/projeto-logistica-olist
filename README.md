@@ -2,7 +2,7 @@
 
 Análise de prazos, atrasos e satisfação nas entregas de um e-commerce brasileiro, feita com **SQL (BigQuery)** e um dashboard no **Looker Studio**.
 
-🔗 **Dashboard:** [COLE AQUI O LINK DO DASHBOARD]
+🔗 **Dashboard:** [(https://datastudio.google.com/reporting/3f468b60-ea3c-4071-90d4-f9581363ce23/page/7MDFG)]
 
 ![Visão geral do dashboard](imagens/dashboard_visao_geral.png)
 
@@ -128,4 +128,4 @@ projeto-logistica-olist/
 
 ## Autor
 
-[SEU NOME] · [LinkedIn](COLE_AQUI_O_LINK_DO_SEU_LINKEDIN)
+[Gabriel Alves] · [LinkedIn]((https://www.linkedin.com/in/gabriel-alves-86846514b/))
