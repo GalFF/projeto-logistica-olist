@@ -4,7 +4,7 @@ Análise de prazos, atrasos e satisfação nas entregas de um e-commerce brasile
 
 🔗 **Dashboard:** [(https://datastudio.google.com/reporting/3f468b60-ea3c-4071-90d4-f9581363ce23/page/7MDFG)]
 
-![Visão geral do dashboard](imagem/dashboard_visao_geral.png)
+![Visão geral do dashboard](imagem/dashboard_visao_geral.PNG)
 
 ## Objetivo
 
