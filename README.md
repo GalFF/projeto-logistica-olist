@@ -128,4 +128,4 @@ projeto-logistica-olist/
 
 ## Autor
 
-[Gabriel Alves] · [LinkedIn]((https://www.linkedin.com/in/gabriel-alves-86846514b/))
+[Gabriel Alves] · [LinkedIn](https://www.linkedin.com/in/gabriel-alves-86846514b/)
